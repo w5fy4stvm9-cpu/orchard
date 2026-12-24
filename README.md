@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [OrchardLinux](https://github.com/OrchardLinux) project's [orchard](https://github.com/OrchardLinux/orchard). All credit goes to the original authors (Henrik Klee and the OrchardLinux contributors). This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-2.0-or-later license is kept unchanged.
+
 # Orchard
 
 <!-- platform:start -->
